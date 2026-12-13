@@ -1,0 +1,6 @@
+Intial project code with A Commit
+<<<<<<< HEAD
+Code added by remote developer with commit c
+=======
+Code added by remote developers with commit D
+>>>>>>> ff75034 (Add local developer code with D commit)
